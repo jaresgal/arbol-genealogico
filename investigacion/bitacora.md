@@ -99,3 +99,4 @@ La familia aclara: el blog mezcla a los dos José (padre e hijo). Anotado en la 
 La familia confirma a Lorenzo Galán, Juana Sanguino y Manuel Heras. Añadidas dos anécdotas y dos fichas de documento.
 El bar: ambigú desde 1959 (Apolo y Baco); convertido en bar en 1984 por José Galán Heras (CosasDeCome).
 La familia aporta: Alejandra nació en 1993. Moisés Galán Castro: la familia cree que en 1981; el reportaje de 2021 le da 31 años (h. 1990). Pendiente de aclarar.
+La familia confirma: Moisés Galán Castro nació en 1981 (la edad del reportaje de 2021 estaba mal). Corregido.

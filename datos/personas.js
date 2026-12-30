@@ -106,8 +106,8 @@ window.PERSONAS = [
     estado:{ padres:["probable","Se deduce de sus apellidos"] } },
   { id:"borja", nombre:"Borja", apellidos:["Galán"], sexo:"h", padres:["moises","conchi"] },
   { id:"moises-primo", nombre:"Moisés", apellidos:["Galán","Castro"], sexo:"h", padres:["jose-tio","maria-jose"],
-    nacimiento:{fecha:"1990", aprox:true}, oficio:"Estudió Arquitectura; atiende el bar Cine Pío XII",
-    estado:{ padres:["confirmado por documento",PRENSA], nacimiento:["sin confirmar",PRENSA+" le daba 31 años; la familia cree que nació en 1981"], oficio:["confirmado por documento",PRENSA] } },
+    nacimiento:{fecha:"1981"}, oficio:"Estudió Arquitectura; atiende el bar Cine Pío XII",
+    estado:{ padres:["confirmado por documento",PRENSA], nacimiento:["confirmado por la familia",window.FUENTE_FAMILIA], oficio:["confirmado por documento",PRENSA] } },
   { id:"alejandra", nombre:"Alejandra", apellidos:["Galán","Castro"], sexo:"m", padres:["jose-tio","maria-jose"],
     nacimiento:{fecha:"1993"},
     estado:{ padres:["probable","Se deduce de sus apellidos"] } }
