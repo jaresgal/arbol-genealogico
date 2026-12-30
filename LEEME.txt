@@ -1,0 +1,18 @@
+ÁRBOL DE LA FAMILIA RESURRECCIÓN GALÁN
+Es privado. Para verlo, doble clic en index.html. Funciona sin internet. No lo subas a ninguna web.
+
+CÓMO AÑADIR COSAS (abre el archivo con el Bloc de notas)
+- Una persona: en datos/personas.js copia una línea parecida y cámbiala.
+    id: un nombre corto y único, sin espacios (ej. "pedro-bisabuelo")
+    padres: ["id-del-padre","id-de-la-madre"]  (se pone en el HIJO)
+    nacimiento / muerte: {fecha:"1930-05-02" o "1930", aprox:true, lugar:"id-del-lugar"}
+    boda: "1957"  (en cualquiera de los dos)
+    estado: por defecto todo es "confirmado por la familia". Para otro dato:
+      estado:{ nacimiento:["confirmado por documento","Registro Civil de ..."] }
+    Los estados son: "confirmado por documento", "confirmado por la familia", "probable", "sin confirmar".
+    Un fallecido debe llevar "muerte". Si no la lleva, la web lo trata como vivo.
+- Un lugar: datos/lugares.js      - Una anécdota: datos/historias.js
+- Una foto: copia el archivo en fotos/ y anótalo en datos/fotos.js
+- Un documento: cópialo en documentos/ y anótalo en datos/documentos.js
+- Qué falta por buscar: datos/plan.js
+Después de guardar, recarga la página. Cuidado con las comas y las comillas.

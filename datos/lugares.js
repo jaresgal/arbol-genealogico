@@ -1,0 +1,27 @@
+/* LUGARES. lat/lon sirven para dibujar el mapa en su dirección y calcular la distancia. */
+window.LUGARES = [
+  { id:"sevilla", nombre:"Sevilla", lat:37.389, lon:-5.984, principal:true,
+    nota:"Es la ciudad principal de la familia. Los abuelos Galán y Muñoz venían de la plaza del Pelícano, donde nació su hija.",
+    foto:"fotos/pueblos/sevilla/foto.jpg", pie:"La Giralda", autor:"Diliff", licencia:"CC BY-SA 3.0" },
+  { id:"san-jeronimo", nombre:"San Jerónimo", lat:37.428, lon:-5.978, detalle:"barrio de Sevilla", enTitulo:false,
+    nota:"La familia lo cuenta entre sus sitios. Falta saber qué rama vivió allí.",
+    foto:"fotos/pueblos/san-jeronimo/foto.jpg", pie:"Biblioteca de San Jerónimo", autor:"CarlosVdeHabsburgo", licencia:"CC BY-SA 3.0" },
+  { id:"badajoz", nombre:"Badajoz", lat:38.879, lon:-6.970, detalle:"provincia; pueblo por saber", dudoso:true, enTitulo:false,
+    nota:"Parte de la familia materna sería de la provincia de Badajoz. Sin confirmar: lo encontrado hasta ahora apunta a Cáceres.",
+    foto:"fotos/pueblos/badajoz/foto.jpg", pie:"Badajoz desde la torre de Espantaperros", autor:"Marsupisupilami", licencia:"CC BY-SA 4.0" },
+  { id:"arroyo", nombre:"Arroyo de la Luz", lat:39.484, lon:-6.585, detalle:"Cáceres", ramas:[2],
+    nota:"El pueblo de Moisés Galán Sanguino y de su madre, según un árbol publicado. Probable.",
+    foto:"fotos/pueblos/arroyo/foto.jpg", pie:"El rollo de Arroyo de la Luz", autor:"Marbregal", licencia:"CC BY-SA 3.0" },
+  { id:"dolar", nombre:"Dólar", lat:37.180, lon:-2.990, detalle:"Granada", ramas:[2],
+    nota:"El pueblo de Encarnación Heras Molina, según un árbol publicado. Probable.",
+    foto:"fotos/pueblos/dolar/foto.jpg", pie:"Iglesia parroquial de Dólar", autor:"Guadalinfo", licencia:"GFDL 1.2" },
+  { id:"toledo", nombre:"Toledo", lat:39.867, lon:-4.033, detalle:"sin confirmar", dudoso:true, enTitulo:false, ramas:[2],
+    nota:"De aquí habría sido Lorenzo Galán, según un testimonio oral. Sin confirmar.",
+    foto:"fotos/pueblos/toledo/foto.jpg", pie:"Catedral de Toledo", autor:"Yair Haklai", licencia:"CC BY-SA 4.0" },
+  { id:"nerva", nombre:"Nerva", lat:37.696, lon:-6.549, detalle:"Huelva", ramas:[3],
+    nota:"El pueblo minero de Pedro Muñoz y Manuela Jiménez, donde nació su hija Carmen.",
+    foto:"fotos/pueblos/nerva/foto.jpg", pie:"Nerva", autor:"Geom", licencia:"CC BY-SA 4.0" },
+  { id:"suiza", nombre:"Suiza", lat:46.80, lon:8.23, detalle:"ciudad por saber", ramas:[0,1],
+    nota:"Los abuelos paternos emigraron aquí y su hijo Antonio Luis se crió en este país.",
+    foto:"fotos/pueblos/suiza/foto.jpg", pie:"Berna", autor:"Daniel Schwen", licencia:"CC BY-SA 4.0" }
+];

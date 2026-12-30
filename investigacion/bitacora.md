@@ -1,0 +1,101 @@
+# Bitácora de búsquedas
+
+## 30/12/2026. Abuelos fallecidos y apellido Resurrección
+Sin resultados sobre ellos (buscador general): Antonio Resurrección Carrera, Milagros Virtudes Lara, José Galán Heras.
+Carmen Muñoz: no buscada aún (nombre muy común; hace falta el segundo apellido o sus padres).
+No se pudo leer: Geneanet, Forebears, PARES (bloquean la consulta automática).
+
+## Aprobado y añadido a la web (Resurrección y Virtudes). Heras y Carrera: solo en estas notas
+Residentes en España a 01/01/2025, según el INE (como 1.er apellido / como 2.º):
+- Resurrección: 181 / 186 en toda España; 15 / 13 en la provincia de Sevilla.
+- Virtudes: 97 / 95 en toda España; 40 / 33 en la provincia de Sevilla.
+- Heras: 10.354 / 10.331; Badajoz 89 / 106; Sevilla 130 / 158.
+- Carrera: 17.460 / 18.118; Sevilla 1.014 / 1.029.
+Fuente: https://www.ine.es/apellidos/formGeneralresult.do?L=0&vista=1&orig=ine&cmb3=99&cmb6=RESURRECCION (cambiar el apellido al final)
+
+Significado de Resurrección: del nombre cristiano, en recuerdo de la resurrección de Cristo.
+Fuente: Dictionary of American Family Names (P. Hanks), citado en https://www.familysearch.org/en/surname?surname=Resurreccion
+
+## 30/12/2026. Con Chrome: Geneanet y PARES
+- PARES, sin resultados: "Resurrección Carrera", "Virtudes Lara".
+- PARES, "Galán Heras": dos papeles de un Juan Galán Heras (Madrid, 1937-1977, Centro Documental de la Memoria Histórica,
+  signaturas SE-MASONERÍA_B,C.1100,27 y DNSD-SECRETARÍA,FICHERO,22,G0006274). La ficha solo dice Madrid.
+  Sin relación demostrada con la familia: NO añadido.
+  https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/11564135
+- Geneanet, "Galán Heras": personas de Segovia, Valladolid y San Sebastián, y una Purificación cuya página ya no existe. Nada añadido.
+- Geneanet, "Resurrección": 177 resultados en general; los vistos son de Madrid, Zaragoza, Francia y Estados Unidos.
+
+## 30/12/2026. Segunda tanda (BOE antiguo, prensa histórica, hemeroteca BNE, Todos los Nombres)
+- Pista SIN CONFIRMAR, no añadida: "Pedro Galán Heras, de Los Blázquez (Córdoba)", licencia de caza
+  (El Defensor de Córdoba, 26/04/1913, p. 2) y una lista en el Boletín de la Provincia de Córdoba (13/11/1930, p. 3).
+  Falta saber su relación con José Galán Heras (nacimiento de ambos, padres).
+  https://prensahistorica.mcu.es/es/consulta/resultados_ocr.do?busq_general=%22Gal%C3%A1n+Heras%22&general_ocr=on
+- BOE/Gaceta: nada de "Galán Heras" ni "Resurrección Carrera"; "Virtudes Lara" solo una señora de Cuba en 1916 (sin relación).
+- Prensa histórica: nada útil de "Resurrección Carrera", "Virtudes Lara" o "Resurrección Virtudes".
+- Todos los Nombres y Hemeroteca de la BNE: la búsqueda automática NO funcionó (en la BNE ni "Miguel de Cervantes" daba resultados). No cuentan como buscados.
+
+## 30/12/2026. FamilySearch (con la cuenta de José Antonio, solo consulta)
+- Sin resultados: "Galán Heras" en Córdoba, Badajoz y Sevilla; hijos de Resurrección + Carrera y de Virtudes + Lara; Galán en Los Blázquez.
+- Resurrección y Virtudes en Sevilla: los resultados vistos son nombres de pila o gente sin relación.
+- Texto completo y árboles: nada que encaje por lugar y apellidos (hay "Virtudes Lara" en cementerios de Antequera, sin relación demostrada).
+
+## 30/12/2026. La madre aporta datos; búsqueda de Moisés Galán Sanguino
+Añadidos (familia): segundo apellido de Carmen Muñoz (Jiménez); bisabuelos Moisés Galán Sanguino y Encarnación Heras.
+Hallazgo PENDIENTE DE APROBAR (árbol de un particular en Geneanet, "angabagbl"; estado: probable):
+- Moisés Galán Sanguino, 20/02/1889 - 19/04/1981, natural de Arroyo de la Luz (Cáceres). Padres: Lorenzo Galán y Juana Sanguino.
+- Encarnación Heras Molina, h. 1889 - 11/12/1973, natural de Dólar (Granada). Padres: Manuel Heras y (nombre desconocido) Molina.
+- Lorenzo Galán: natural de Toledo (testimonio oral). Juana Sanguino: Arroyo de la Luz (testimonio oral).
+- Los hijos figuran como privados: no se ve si José está entre ellos.
+Otras menciones sin relación demostrada: María Galán Sanguino, 70 años, muerta en 1933 (El Radical, Cáceres, 14/11/1933, p. 3);
+Bruno y Ceferino Galán Sanguino (BOP de Cáceres, 03/05/1904, p. 5).
+La familia (30/12/2026) confirma que le suena lo de Granada y que Moisés trabajó con el corcho o tuvo un cine. Falta que José apruebe añadir los datos.
+
+## 30/12/2026. Añadido lo aprobado (bisabuelos y tatarabuelos) y búsqueda hacia atrás
+- FamilySearch (sin sesión iniciada, resultados limitados): nada sobre Lorenzo Galán, Juana Sanguino ni Encarnación Heras Molina. Repetir con sesión.
+- Geneanet: Manuel Heras, "escribiente del Ayuntamiento (¿de Dólar?)", testimonio oral. Aprobado y añadido como «sin confirmar».
+  Hermanos de Encarnación según el árbol: Carmen (h. 1908-2001), Concepción y Juan Heras Molina. Pendiente.
+- Prensa Histórica: un Lorenzo Galán de Malpartida en el BOP de Cáceres (20-24/08/1860): sin relación demostrada.
+
+## 30/12/2026. FamilySearch con sesión
+- Sin registros transcritos útiles (Galán Sanguino, Heras Molina, Arroyo, Dólar).
+- Catálogo: Arroyo de la Luz, registros parroquiales 1542-1881 (koha:673908; bautismos 1844-1871, grupo 8174624).
+- Catálogo: Dólar, expedientes matrimoniales 1575-1923 (koha:590706; 1858-1918, grupo 8089548).
+- Las imágenes de ambos están RESTRINGIDAS desde casa: solo en un centro o biblioteca de FamilySearch. No se han podido leer.
+- Preparadas cartas a los archivos diocesanos: solicitudes/archivos-diocesanos.txt
+
+## 30/12/2026. La familia aporta: Pedro Muñoz y Manuela Jiménez son los padres de Carmen Muñoz Jiménez. Añadidos.
+La familia aporta que Pedro y Manuela eran de Nerva (Huelva).
+FamilySearch: sin registros de sus hijos ni libros de Nerva en el catálogo. Carta preparada: solicitudes/partidas-nerva.txt
+La familia aporta: Pedro era minero en Nerva (zona de Riotinto). Añadido.
+La familia aporta: Carmen Muñoz Jiménez nació en Nerva (zona minera). Añadido.
+
+## 30/12/2026. Más sitios
+- Todos los Nombres: buscador general y artículo sobre la represión en Nerva: nada sobre Pedro Muñoz, Muñoz Jiménez ni Galán Heras. El buscador de nombres no filtró: NO queda buscado. Repetir a mano.
+- PARES ("Pedro Muñoz" Nerva): sin datos. Prensa Histórica: 146 resultados, nombre demasiado común, no revisados.
+- Geneanet (Muñoz Jiménez, Nerva): sin árboles que encajen en la primera página. Hemeroteca BNE: la búsqueda no filtró, no cuenta.
+
+## 30/12/2026. Búsqueda con agentes (autorizada) y FamilySearch/Geneanet
+- Familiares vivos (solo genealogía): nada claro. Sobre José Antonio: perfil profesional de LinkedIn (probable), añadido el oficio.
+  Un directorio de Scrum Manager con el mismo nombre: sin verificar, no añadido.
+- Rama paterna: nada atribuible. Contexto: línea de apellido Resurrección en Vegas de Domingo Rey (Salamanca), de un expósito hacia 1825
+  (https://estagenealogia.blogspot.com/2019/02/el-apellido-resurreccion.html), sin vínculo. En FamilySearch, un José Virtudes (n. 1856) en el censo
+  municipal de Sevilla de 1900: sin vínculo demostrado, conviene mirarlo.
+- Rama materna: nada nuevo. Contexto: hubo fábricas de corcho en Arroyo de la Luz; el cine del pueblo era de la familia Solano.
+  Riotinto conserva además las "fichas Taylor" de obreros (1932-1941).
+- Añadidos, del árbol de Geneanet (probable): Carmen, Concepción y Juan Heras Molina, hermanos de Encarnación.
+- No añadidos por no cumplir las reglas: Juan y Pedro Galán Heras (solo coinciden los apellidos).
+
+## 30/12/2026. Internet abierto
+- Blog Sevilla Desaparecida: cine de verano Pío XII (abierto h. 1959, cerrado en 1981); el bar lo llevaba un José Galán desde el principio y seguía en 2013.
+  SIN CONFIRMAR que sea de la familia. No añadido. Preguntar en casa.
+  https://sevilladesaparecida.blogspot.com/2013/06/cines-de-verano-en-1982-vista-de-pajaro.html
+- Cine en San Jerónimo con Moisés Galán, "Galán Sanguino", emigrantes en Suiza y Heras Molina en Dólar: nada.
+CONFIRMADO POR LA FAMILIA (30/12/2026): Moisés montó el cine Pío XII, José Galán Heras lo llevó con el bar, y José Galán Muñoz sigue con el bar. Añadido.
+Ojo: el blog dice que el José que seguía en 2013 llevaba el ambigú desde el inicio (h. 1959); pudo mezclar padre e hijo.
+La familia aporta: la madre nació en la plaza del Pelícano (Sevilla) y los abuelos Galán-Muñoz venían de allí. Añadido; carta del padrón actualizada.
+La familia aclara: el blog mezcla a los dos José (padre e hijo). Anotado en la ficha del documento.
+
+## 30/12/2026. Artículos sobre el bar y confirmación de la familia
+La familia confirma a Lorenzo Galán, Juana Sanguino y Manuel Heras. Añadidas dos anécdotas y dos fichas de documento.
+El bar: ambigú desde 1959 (Apolo y Baco); convertido en bar en 1984 por José Galán Heras (CosasDeCome).
+La familia aporta: Alejandra nació en 1993. Moisés Galán Castro: la familia cree que en 1981; el reportaje de 2021 le da 31 años (h. 1990). Pendiente de aclarar.

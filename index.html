@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Familia Resurrección Galán</title>
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="desenfoque" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>
+</svg>
+
+<header class="barra">
+  <nav aria-label="Secciones">
+    <a href="#arbol">Árbol</a><a href="#anecdotas">Anécdotas</a><a href="#fotos">Fotos</a><a href="#documentos">Documentos</a><a href="#recorrido">Recorrido</a><a href="#lugares">Lugares</a><a href="#apellidos">Apellidos</a><a href="#plan">Plan</a>
+  </nav>
+  <div class="buscador">
+    <input id="buscar" type="search" placeholder="Buscar persona" autocomplete="off" aria-label="Buscar persona">
+    <ul id="sugerencias" hidden></ul>
+  </div>
+  <button id="ojo" type="button" aria-pressed="false" aria-label="Ocultar los nombres de las personas vivas" title="Ocultar los nombres de las personas vivas">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="tachado" d="M4 4l16 16"/>
+    </svg>
+  </button>
+</header>
+
+<main>
+  <section id="arbol">
+    <div class="portada">
+      <h1>Familia<br><span id="apellidos-portada"></span></h1>
+      <p id="resumen"></p>
+    </div>
+    <div class="controles">
+      <div id="ramas" role="group" aria-label="Resaltar una rama"></div>
+      <div class="selector" role="group" aria-label="Forma del árbol">
+        <button type="button" data-vista="clasico" aria-pressed="true">Árbol clásico</button>
+        <button type="button" data-vista="abanico" aria-pressed="false">Abanico</button>
+      </div>
+    </div>
+    <div class="lienzo">
+      <p id="aviso" hidden><span>Desliza hacia los lados para verlo entero.</span> <button type="button" id="ir-a-mi">Ir a mí</button></p>
+      <div id="marco"></div>
+    </div>
+    <div class="bajo-arbol">
+      <button type="button" id="ver-parientes" aria-expanded="false" aria-controls="parientes">Tíos, primos y otros parientes</button>
+      <div id="parientes" hidden></div>
+      <div id="leyenda"></div>
+    </div>
+  </section>
+  <section id="anecdotas"></section>
+  <section id="fotos"></section>
+  <section id="documentos"></section>
+  <section id="recorrido"></section>
+  <section id="lugares"></section>
+  <section id="apellidos"></section>
+  <section id="plan"></section>
+</main>
+
+<div id="ficha" role="dialog" aria-modal="false" aria-label="Ficha" hidden></div>
+<div id="visor" role="dialog" aria-modal="true" aria-label="Visor" hidden></div>
+
+<script src="datos/personas.js"></script>
+<script src="datos/lugares.js"></script>
+<script src="datos/historias.js"></script>
+<script src="datos/fotos.js"></script>
+<script src="datos/documentos.js"></script>
+<script src="datos/apellidos.js"></script>
+<script src="datos/plan.js"></script>
+<script src="js/base.js"></script>
+<script src="js/arbol.js"></script>
+<script src="js/secciones.js"></script>
+</body>
+</html>
