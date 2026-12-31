@@ -6,7 +6,7 @@ window.DOCUMENTOS = [ {
 } ]; */
 window.DOCUMENTOS = [
   { id:"padron-1900", anio:1900, titulo:"Eleuterio, taponero, en el padrón de Sevilla", ramas:[2], personas:["eleuterio","ana-centeno"],
-    que:"Hoja del padrón de 1900. {eleuterio|Eleuterio}, de 25 años y nacido en Arroyo del Puerco (hoy Arroyo de la Luz), vive en la parroquia de San Román con su mujer, {ana-centeno|Ana}. Oficio: taponero.",
+    que:"Hoja del padrón de 1900. {eleuterio|Eleuterio}, de 25 años y nacido en Arroyo del Puerco, como se llamaba entonces Arroyo de la Luz, vive en la parroquia de San Román con su mujer, {ana-centeno|Ana}. Oficio: taponero.",
     origen:"Archivo Municipal de Sevilla, visto en FamilySearch" },
   { id:"padron-1902", anio:1902, titulo:"Ceferino, hijo de Lorenzo y Juana", ramas:[2], personas:["ceferino","sabina","lorenzo","juana"],
     que:"Hoja del padrón de 1902, también en la parroquia de San Román. Dice que los padres de {ceferino|Ceferino} se llamaban {lorenzo|Lorenzo} y {juana|Juana}, y que llevaba un año en Sevilla.",

@@ -120,3 +120,5 @@ La familia confirma los parentescos de los primos.
 - Sin poder mirar: prensa suiza, buscar.combatientes.es (piden comprobar que eres una persona), estudio sobre la fábrica Armstrong, fichas Taylor.
 - La familia reconoce a Abdón y a Ceferino; Eleuterio «puede ser»: sigue como probable.
 - La familia cuenta que Abdón y Ceferino trabajaban en el corcho con Moisés.
+- Nombres del pueblo: Arroyo del Fresno, Arroyo del Puerco y, desde diciembre de 1937, Arroyo de la Luz (Wikipedia). Repetida la búsqueda en FamilySearch con los nombres antiguos y con cada hermano: nada nuevo.
+- BOP de Cáceres de 3/5/1904: la imagen no llegó a cargar; falta ver de qué pueblo es la lista de Bruno y Ceferino.
