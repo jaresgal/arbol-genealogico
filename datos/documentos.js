@@ -36,5 +36,8 @@ window.DOCUMENTOS = [
     origen:"CosasDeCome Sevilla, 29 de octubre de 2021, firmado por Pepe Monforte" },
   { id:"apolo-baco", archivo:"documentos/solo-en-casa/apolo-baco.pdf", soloEnCasa:true, enlace:"https://apoloybaco.com/gastronomia/bar-cine-pio-xii/", titulo:"Bar Cine Pío XII, en una guía de barrios", ramas:[2], personas:["jose-abuelo","jose-tio"],
     que:"Cuenta que fue el ambigú del cine de verano desde 1959 y que siguió abierto cuando el cine desapareció, a principios de los ochenta.",
-    origen:"Asociación Apolo y Baco, sin fecha" }
+    origen:"Asociación Apolo y Baco, sin fecha" },
+  { id:"defuncion-antonio-luis", archivo:"documentos/solo-en-casa/defuncion-antonio-luis-2023.pdf", soloEnCasa:true, anio:2023, lugar:"sevilla", titulo:"Certificado de defunción de Antonio Luis", ramas:[0], personas:["antonio-luis","antonio-abuelo","milagros-abuela"],
+    que:"Confirma que {antonio-luis|Antonio Luis} nació en Sevilla el 14 de febrero de 1961, que murió en Sevilla el 1 de septiembre de 2023 y que era hijo de {antonio-abuelo|Antonio} y {milagros-abuela|Milagros}.",
+    origen:"Registro Civil de Sevilla, certificación literal" }
 ];

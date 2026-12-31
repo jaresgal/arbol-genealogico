@@ -126,3 +126,5 @@ La familia confirma los parentescos de los primos.
 - La lista del BOP de 3/5/1904, según lee José Antonio, es de la Junta del censo electoral: excluidos de las listas por carecer de las condiciones para ser electores. Posible motivo, sin confirmar: Ceferino ya vivía en Sevilla en 1902.
 - Copias en documentos/ (se publican): boletín de 1904, padrones, alistamiento y Dólar, por decisión de José Antonio. En documentos/solo-en-casa/ (no se publican): la Gaceta de 1903 y los tres artículos, que en la web llevan enlace al original.
 - Bruno en Sevilla: probadas en FamilySearch las formas Sanguino, Sangino, Sanquino y Janguino, y por nombre de pila; nada. Vistas las hojas contiguas a Eleuterio (Gallos 10, 1900) y Ceferino (Sol 58, 1902): ningún otro Galán. Un vecino de Eleuterio, de Barcarrota (Badajoz), también era taponero.
+
+- 31/12/2026. José Antonio aporta el certificado literal de defunción de su padre (Registro Civil de Sevilla). Confirma nacimiento, muerte, segundo apellido y nombres de los padres; no trae los apellidos de estos ni su lugar de nacimiento. La copia queda solo en documentos/solo-en-casa/ porque lleva DNI y domicilio.

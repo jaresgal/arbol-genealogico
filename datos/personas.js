@@ -3,6 +3,7 @@ window.YO = "jose-antonio";
 
 window.FUENTE_FAMILIA = "Lo cuenta la familia ({jose-antonio|José Antonio}, diciembre de 2026)";
 
+const DEFUNCION2023 = "Certificado literal de defunción, Registro Civil de Sevilla (copia en casa)";
 const ARBOL = "Árbol de Andrés García-Baquero León en Geneanet, consultado el 30/12/2026";
 const ORAL = "Testimonio oral recogido en el árbol de Andrés García-Baquero León (Geneanet)";
 const EPOCA = "Se deduce de la época: tuvieron un hijo hacia 1889";
@@ -25,9 +26,10 @@ window.PERSONAS = [
     eseDia:{texto:"Elton John publicó el álbum «The One».", fuente:"Wikipedia en español, «22 de junio»"} },
 
   { id:"antonio-luis", nombre:"Antonio Luis", apellidos:["Resurrección","Virtudes"], sexo:"h",
-    nacimiento:{fecha:"1961-02-14", lugar:"sevilla"}, muerte:{fecha:"2023-09-01"},
+    nacimiento:{fecha:"1961-02-14", lugar:"sevilla"}, muerte:{fecha:"2023-09-01", lugar:"sevilla"},
     padres:["antonio-abuelo","milagros-abuela"], pareja:"carmen-galan",
     historia:"Se crió en Suiza.",
+    estado:{ nombre:["confirmado por documento",DEFUNCION2023], apellido2:["confirmado por documento",DEFUNCION2023], nacimiento:["confirmado por documento",DEFUNCION2023], muerte:["confirmado por documento",DEFUNCION2023], padres:["confirmado por documento",DEFUNCION2023] },
     eseDia:{texto:"Un equipo de la Universidad de California creó por primera vez el elemento químico 103, el lawrencio.", fuente:"Wikipedia en español, «Lawrencio»"} },
 
   { id:"carmen-galan", nombre:"Carmen", apellidos:["Galán","Muñoz"], sexo:"m",
