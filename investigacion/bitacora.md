@@ -118,3 +118,4 @@ La familia confirma los parentescos de los primos.
 - Rama paterna: nada. Ni Virtudes ni Resurrección como apellido en los índices de quintas (1839-1903) y defunciones (1841-1882) de Sevilla. El INE concentra Virtudes en La Rinconada.
 - Nerva: nada de Pedro, Manuela ni Carmen.
 - Sin poder mirar: prensa suiza, buscar.combatientes.es (piden comprobar que eres una persona), estudio sobre la fábrica Armstrong, fichas Taylor.
+- La familia reconoce a Abdón y a Ceferino; Eleuterio «puede ser»: sigue como probable.
