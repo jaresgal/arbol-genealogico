@@ -14,6 +14,7 @@ const CENSO1900 = "Padrón de Sevilla de 1900, parroquia de San Román (Archivo 
 const CENSO1902 = "Padrón de Sevilla de 1902, parroquia de San Román (Archivo Municipal de Sevilla, visto en FamilySearch)";
 const GACETA1903 = "Gaceta de Madrid, 28/10/1903, p. 397";
 const DOLAR1904 = "Expediente de la maestra Encarnación Rodríguez Linares, Dólar, septiembre de 1904 (visto en FamilySearch)";
+const BOP1904 = "Boletín Oficial de la Provincia de Cáceres, 3/5/1904, p. 5: lista de Arroyo del Puerco";
 const EPOCA_TIOS = "Se deduce de la época: nació en el siglo XIX";
 
 window.PERSONAS = [
@@ -90,8 +91,8 @@ window.PERSONAS = [
   /* Hermanos de Moisés, encontrados en documentos */
   { id:"ceferino", nombre:"Ceferino", apellidos:["Galán","Sanguino"], sexo:"h", padres:["lorenzo","juana"], pareja:"sabina", fallecido:true,
     nacimiento:{fecha:"1873", aprox:true}, oficio:"Jornalero",
-    historia:"En 1902 llevaba un año en Sevilla con su mujer y dos hijos pequeños. El padrón dice que venía de Cáceres. Trabajó en el corcho con sus hermanos.",
-    estado:{ nombre:["confirmado por documento",CENSO1902], nacimiento:["confirmado por documento",CENSO1902], padres:["confirmado por documento",CENSO1902+"; la familia reconoce el nombre"], pareja:["confirmado por documento",CENSO1902], oficio:["confirmado por documento",CENSO1902], historia:["confirmado por documento",CENSO1902+"; lo del corcho lo cuenta la familia"], fallecido:["probable",EPOCA_TIOS] } },
+    historia:"En 1902 llevaba un año en Sevilla con su mujer y dos hijos pequeños. El padrón dice que venía de Cáceres. Trabajó en el corcho con sus hermanos. En 1904 sale en una lista de Arroyo del Puerco.",
+    estado:{ nombre:["confirmado por documento",CENSO1902], nacimiento:["confirmado por documento",CENSO1902], padres:["confirmado por documento",CENSO1902+"; la familia reconoce el nombre"], pareja:["confirmado por documento",CENSO1902], oficio:["confirmado por documento",CENSO1902], historia:["confirmado por documento",CENSO1902+"; "+BOP1904+"; lo del corcho lo cuenta la familia"], fallecido:["probable",EPOCA_TIOS] } },
   { id:"sabina", nombre:"Sabina", apellidos:["Rey","Hurtado"], sexo:"m", pareja:"ceferino", fallecido:true, nacimiento:{fecha:"1878", aprox:true},
     estado:{ nombre:["confirmado por documento",CENSO1902], nacimiento:["confirmado por documento",CENSO1902], pareja:["confirmado por documento",CENSO1902], fallecido:["probable",EPOCA_TIOS] } },
   { id:"eleuterio", nombre:"Eleuterio", apellidos:["Galán","Sanguino"], sexo:"h", padres:["lorenzo","juana"], pareja:"ana-centeno", fallecido:true,
@@ -100,6 +101,9 @@ window.PERSONAS = [
     estado:{ nombre:["confirmado por documento",CENSO1900], nacimiento:["confirmado por documento",CENSO1900], padres:["probable","Coinciden los dos apellidos, el pueblo y el nombre de la madre, Juana; el padrón de 1900 deja en blanco el del padre. A la familia le suena, sin seguridad"], pareja:["confirmado por documento",CENSO1900], oficio:["confirmado por documento",CENSO1900], historia:["confirmado por documento",CENSO1900], fallecido:["probable",EPOCA_TIOS] } },
   { id:"ana-centeno", nombre:"Ana", apellidos:["Centeno","Villalba"], sexo:"m", pareja:"eleuterio", fallecido:true, nacimiento:{fecha:"1876", aprox:true, lugar:"arroyo"},
     estado:{ nombre:["confirmado por documento",CENSO1900], nacimiento:["confirmado por documento",CENSO1900], pareja:["confirmado por documento",CENSO1900], fallecido:["probable",EPOCA_TIOS] } },
+  { id:"bruno", nombre:"Bruno", apellidos:["Galán","Sanguino"], sexo:"h", padres:["lorenzo","juana"], fallecido:true,
+    historia:"En 1904 sale, junto a su hermano Ceferino, en una lista de Arroyo del Puerco, hoy Arroyo de la Luz.",
+    estado:{ nombre:["confirmado por documento",BOP1904], padres:["confirmado por la familia",window.FUENTE_FAMILIA], historia:["confirmado por documento",BOP1904], fallecido:["probable","Se deduce de la época: ya figura en una lista de 1904"] } },
   { id:"abdon", nombre:"Abdón", apellidos:["Galán","Sanguino"], sexo:"h", padres:["lorenzo","juana"], fallecido:true,
     nacimiento:{fecha:"1885", aprox:true, lugar:"arroyo"}, oficio:"Taponero: hacía tapones de corcho", historia:"Trabajó en el corcho con sus hermanos.",
     estado:{ nombre:["confirmado por documento",GACETA1903], nacimiento:["confirmado por documento",GACETA1903], padres:["confirmado por documento",GACETA1903+"; la familia reconoce el nombre"], oficio:["confirmado por documento",GACETA1903], historia:["confirmado por la familia",window.FUENTE_FAMILIA], fallecido:["probable",EPOCA_TIOS] } },
