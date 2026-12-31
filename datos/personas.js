@@ -101,14 +101,14 @@ window.PERSONAS = [
 
   /* Primos */
   { id:"jose-jorge", nombre:"José Jorge", apellidos:["Galán","Retamar"], sexo:"h", padres:["jorge","manuela"],
-    estado:{ padres:["probable","Se deduce de sus apellidos"] } },
+    estado:{ padres:["confirmado por la familia",window.FUENTE_FAMILIA] } },
   { id:"carmen-primo", nombre:"Carmen", apellidos:["Galán","Retamar"], sexo:"m", padres:["jorge","manuela"],
-    estado:{ padres:["probable","Se deduce de sus apellidos"] } },
+    estado:{ padres:["confirmado por la familia",window.FUENTE_FAMILIA] } },
   { id:"borja", nombre:"Borja", apellidos:["Galán"], sexo:"h", padres:["moises","conchi"] },
   { id:"moises-primo", nombre:"Moisés", apellidos:["Galán","Castro"], sexo:"h", padres:["jose-tio","maria-jose"],
     nacimiento:{fecha:"1981"}, oficio:"Estudió Arquitectura; atiende el bar Cine Pío XII",
     estado:{ padres:["confirmado por documento",PRENSA], nacimiento:["confirmado por la familia",window.FUENTE_FAMILIA], oficio:["confirmado por documento",PRENSA] } },
   { id:"alejandra", nombre:"Alejandra", apellidos:["Galán","Castro"], sexo:"m", padres:["jose-tio","maria-jose"],
     nacimiento:{fecha:"1993"},
-    estado:{ padres:["probable","Se deduce de sus apellidos"] } }
+    estado:{ padres:["confirmado por la familia",window.FUENTE_FAMILIA] } }
 ];
