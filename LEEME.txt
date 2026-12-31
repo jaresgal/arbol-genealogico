@@ -16,3 +16,6 @@ CÓMO AÑADIR COSAS (abre el archivo con el Bloc de notas)
 - Un documento: cópialo en documentos/ y anótalo en datos/documentos.js
 - Qué falta por buscar: datos/plan.js
 Después de guardar, recarga la página. Cuidado con las comas y las comillas.
+
+- documentos/solo-en-casa/ guarda copias para uso personal. No se sube a GitHub: haz tú una copia de seguridad de esa carpeta.
+  En datos/documentos.js esos documentos llevan soloEnCasa:true.
