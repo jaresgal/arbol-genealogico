@@ -101,3 +101,20 @@ El bar: ambigú desde 1959 (Apolo y Baco); convertido en bar en 1984 por José G
 La familia aporta: Alejandra nació en 1993. Moisés Galán Castro: la familia cree que en 1981; el reportaje de 2021 le da 31 años (h. 1990). Pendiente de aclarar.
 La familia confirma: Moisés Galán Castro nació en 1981 (la edad del reportaje de 2021 estaba mal). Corregido.
 La familia confirma los parentescos de los primos.
+
+## 31/12/2026
+- La familia aporta: María de los Milagros tiene dos hijos, Jesús y Agustín Resurrección Rojas. Añadidos. Falta el nombre del otro progenitor (apellido Rojas).
+
+### Segunda ronda, con Chrome y FamilySearch (31/12/2026)
+- Moisés Galán Sanguino, exportador: Gaceta 8/8/1934 p. 1360 (n.º 4.547) y BOE 4/9/1938 anexo 2 (n.º 242, corcho). Páginas leídas; copias en documentos/.
+- Padrón de Sevilla 1902: Ceferino Galán Sanguino, 29, de Cáceres, jornalero, padres Lorenzo y Juana; mujer Sabina Rey Hurtado; dos hijos (nombres cortados por la encuadernación).
+- Padrón de Sevilla 1900: Eleuterio Galán Sanguino, 25, de Arroyo del Puerco, taponero; madre Juana, padre en blanco; mujer Ana Centeno Villalba (el nombre se lee con dificultad).
+- Gaceta 28/10/1903 p. 397: Abdón Galán Sanguino, hijo de Lorenzo y Juana, de Arroyo del Puerco, taponero, 18 años. Es una citación judicial; en la web solo van el parentesco y el oficio.
+- Alistamiento de Sevilla 1912: Moisés, n.º 204, «resultó inútil, libre». Lo de «hijo de viuda» es del mozo anterior.
+- Dólar 1904: Manuel Heras firma como juez municipal suplente. También un Manuel Heras firma en Dólar en 1898 (protocolos de Almería). 1867: Francisco Heras, secretario del Ayuntamiento (Gaceta 10/6/1867 p. 2). Sin prueba de parentesco.
+- Bruno Galán Sanguino (BOP Cáceres 3/5/1904): solo apellidos. Sin añadir.
+- Juan Heras Molina: según Geneanet, casado con una hija de Antonio Cuéllar Alhambra. Sin añadir.
+- El Pelícano fue fábrica de corcho de los años veinte: https://idus.us.es/handle/11441/102229
+- Rama paterna: nada. Ni Virtudes ni Resurrección como apellido en los índices de quintas (1839-1903) y defunciones (1841-1882) de Sevilla. El INE concentra Virtudes en La Rinconada.
+- Nerva: nada de Pedro, Manuela ni Carmen.
+- Sin poder mirar: prensa suiza, buscar.combatientes.es (piden comprobar que eres una persona), estudio sobre la fábrica Armstrong, fichas Taylor.

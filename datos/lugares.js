@@ -10,7 +10,7 @@ window.LUGARES = [
     nota:"Parte de la familia materna sería de la provincia de Badajoz. Sin confirmar: lo encontrado hasta ahora apunta a Cáceres.",
     foto:"fotos/pueblos/badajoz/foto.jpg", pie:"Badajoz desde la torre de Espantaperros", autor:"Marsupisupilami", licencia:"CC BY-SA 4.0" },
   { id:"arroyo", nombre:"Arroyo de la Luz", lat:39.484, lon:-6.585, detalle:"Cáceres", ramas:[2],
-    nota:"El pueblo de Moisés Galán Sanguino y de su madre, según un árbol publicado. Probable.",
+    nota:"El pueblo de los Galán Sanguino. Un padrón de 1900 y la Gaceta de 1903 dicen que Eleuterio y Abdón, hermanos de Moisés, nacieron aquí; que naciera también Moisés sale de un árbol consultado y es probable.",
     foto:"fotos/pueblos/arroyo/foto.jpg", pie:"El rollo de Arroyo de la Luz", autor:"Marbregal", licencia:"CC BY-SA 3.0" },
   { id:"dolar", nombre:"Dólar", lat:37.180, lon:-2.990, detalle:"Granada", ramas:[2],
     nota:"El pueblo de Encarnación Heras Molina, según un árbol publicado. Probable.",
