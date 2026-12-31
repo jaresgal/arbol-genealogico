@@ -139,3 +139,15 @@ La familia confirma los parentescos de los primos.
 - Virtudes: una web de apellidos lo concentra en Sevilla (67) y Toledo (38). Nada de la familia en Toledo.
 - PARES: cuatro fichas de «Moisés Galán» sin segundo apellido o con otro. No atribuibles. Pueden pedirse al CDMH de Salamanca.
 - Geneanet, búsqueda por lugar: pide cuenta. No consultado. Prensa Histórica: nada.
+
+### Rama paterna: San Jerónimo, La Rinconada y Baeza (31/12/2026)
+- La Rinconada: nada de Virtudes, Lara, Resurrección ni Carrera en FamilySearch. Solo se apoya en la concentración del apellido (INE).
+- PISTA SIN DEMOSTRAR, no añadida: familia Virtudes Moreno, de Baeza (Jaén), en los padrones de Sevilla de 1894, 1895, 1900, 1901 y 1902.
+  Corrige lo dicho antes («nada en Sevilla»): estaban, varios con el apellido mal copiado (Voitudes, Vertudes, Virtuos).
+  Padres: Esteban Virtudes y Teresa Moreno Ruiz (63 años y viuda en 1894, hija de Alejandro y Vicenta).
+  Hijos: José (h. 1857, comercio, casado con Emilia Ferreira Rodríguez, Santillana 4), Alejandra (h. 1864), Rafael (h. 1865), Consuelo o Consolación (h. 1876).
+  Rafael: dependiente de comercio (1894), industrial en Sierpes 69 (1900), periodista (1902, calle León 9). Hijos: Carmen (h. 1895), Rafael (h. 1897), Esteban (h. 1900; no sale en 1902), José María (1902).
+  Ojo: su mujer figura como Cecilia Castro Romero (1900) y María Díaz Castro (1902). Sin explicar.
+  Para enlazar hace falta el nombre del padre de Milagros Virtudes Lara: su partida de nacimiento.
+  Hojas: ark 9392-81RC-K (1900, Rafael), 9392-81TT-Y (1900, José), 33S7-9GN9-T47 (1902), 939N-NJ92-16 (1894).
+- Un Rafael Virtudes Díaz, del comercio y vecino de Badalona, casado con Evangelina Gómez Merino (notaría de Cádiz, 1924; ark 3QHV-L7K2-XRWS). Probablemente el hijo de Rafael; por la esposa, esa pareja no son los padres de Milagros. Quedan por seguir José María (1902), Esteban y la rama de José.
