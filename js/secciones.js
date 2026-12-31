@@ -30,7 +30,7 @@ function verEn(){
   const m = d.resaltado;
   visor.innerHTML = `<div class="herr"><button type="button" data-v="menos" aria-label="Alejar">−</button><button type="button" data-v="mas" aria-label="Acercar">+</button><button type="button" data-v="antes" aria-label="Anterior">←</button><button type="button" data-v="despues" aria-label="Siguiente">→</button><button type="button" data-v="cerrar">Cerrar</button></div>
     <div class="hoja"><div class="pagina" style="width:${zoom * 100}%;max-width:${zoom * 900}px">${medio}${m ? `<div class="marca" style="left:${m.x}%;top:${m.y}%;width:${m.ancho}%;height:${m.alto}%"></div>` : ""}</div></div>
-    <aside><h3>${esc(d.titulo)}</h3><p>${A.texto(d.que || "")}</p><p>${[d.anio, A.lugar(d.lugar)].filter(Boolean).map(esc).join(", ")}</p>
+    <aside><h3>${esc(d.titulo)}</h3><p>${A.texto(d.que || "")}</p>${d.cita ? `<p>Dice el original: «${A.texto(d.cita)}»</p>` : ""}<p>${[d.anio, A.lugar(d.lugar)].filter(Boolean).map(esc).join(", ")}</p>
     <p>${(d.personas || []).map(id => P[id] ? A.enlace(id) : "").join("<br>")}</p>${d.origen ? `<p class="suave">Sale de: ${esc(d.origen)}</p>` : ""}</aside>`;
 }
 function abrirVisor(lista, i, desde){ serie = lista; pos = i; zoom = 1; volver = desde; visor.hidden = false; verEn(); $("[data-v=cerrar]", visor).focus(); }

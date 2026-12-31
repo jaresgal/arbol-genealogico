@@ -128,3 +128,4 @@ La familia confirma los parentescos de los primos.
 - Bruno en Sevilla: probadas en FamilySearch las formas Sanguino, Sangino, Sanquino y Janguino, y por nombre de pila; nada. Vistas las hojas contiguas a Eleuterio (Gallos 10, 1900) y Ceferino (Sol 58, 1902): ningún otro Galán. Un vecino de Eleuterio, de Barcarrota (Badajoz), también era taponero.
 
 - 31/12/2026. José Antonio aporta el certificado literal de defunción de su padre (Registro Civil de Sevilla). Confirma nacimiento, muerte, segundo apellido y nombres de los padres; no trae los apellidos de estos ni su lugar de nacimiento. La copia queda solo en documentos/solo-en-casa/ porque lleva DNI y domicilio.
+- Los tres artículos del cine llevan ahora en la web una cita corta con autor y enlace. Las copias completas siguen solo en casa, por ser de sus autores.
