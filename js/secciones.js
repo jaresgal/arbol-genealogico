@@ -22,7 +22,7 @@ const visor = $("#visor");
 let serie = [], pos = 0, zoom = 1, volver = null;
 function verEn(){
   const d = serie[pos];
-  const medio = !d.archivo ? `<p>${d.soloEnCasa ? "La copia de este documento se abre solo desde el ordenador de casa." : "No hay copia guardada de este documento; solo sus datos."}</p>`
+  const medio = !d.archivo ? `<p>${d.enlace ? `<a href="${esc(d.enlace)}" target="_blank" rel="noopener noreferrer">Abrir el artículo original</a>` : d.soloEnCasa ? "La copia de este documento se abre solo desde el ordenador de casa." : "No hay copia guardada de este documento; solo sus datos."}</p>`
     : d.tipo === "video" ? `<video src="${esc(d.archivo)}" controls></video>`
     : d.tipo === "audio" ? `<audio src="${esc(d.archivo)}" controls></audio>`
     : /\.pdf$/i.test(d.archivo) ? `<iframe src="${esc(d.archivo)}" title="${esc(d.titulo)}" style="width:100%;height:80vh;border:0"></iframe>`
