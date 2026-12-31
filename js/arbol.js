@@ -23,6 +23,57 @@ const nombreGen = g => GENERACIONES[g] || `${NUMEROS[g] || g} generaciones atrá
 const probable = (p, campo) => p.estado && p.estado[campo] && /probable|sin confirmar/.test(p.estado[campo][0]);
 const resumenAria = p => A.vivo(p) && document.body.classList.contains("ojo") ? "Persona viva" : `${A.completo(p)}, ${A.parentesco(p)}`;
 
+/* Hijos de antepasados que no son antepasados: tíos, tías abuelas y sus familias */
+function losColaterales(){
+  const colaterales = window.PERSONAS.filter(p => !A.anc[p.id] && p !== A.yo && !A.hermanos(A.yo).includes(p) && (p.padres || []).some(x => A.anc[x]))
+    .map(p => {
+      const madre = p.padres.find(x => A.anc[x]), a = A.anc[madre];
+      return {p, g: a.prof - 1, lado: a.camino[0], rama: a.prof === 2 ? a.camino[0] * 2 : (a.camino.length > 1 ? a.camino[0] * 2 + a.camino[1] : a.camino[0] * 2),
+        pareja: A.parejas(p).filter(q => !A.anc[q.id])[0], hijos: A.hijos(p.id)};
+    }).sort((a, b) => a.g - b.g);
+  return colaterales;
+}
+
+/* ---------- Árbol en el móvil: de arriba abajo, sin deslizar de lado ---------- */
+function lista(){
+  const colaterales = losColaterales();
+  const maxProf = Math.max(...Object.values(A.anc).map(a => a.prof));
+  const caja = (p, rama, g, hijo) => {
+    const dudoso = hijo && probable(hijo, "padres"), v = A.vivo(p) ? "vivo" : "", an = A.anios(p);
+    return `<button type="button" class="mitad${dudoso ? " dudosa" : ""}" style="--c:${rama === null ? "var(--tinta)" : A.color(rama)}" data-persona="${p.id}" data-rama="${rama ?? ""}">
+      ${g <= 2 ? `<span class="iniciales"><span class="${v}">${esc(iniciales(p))}</span></span>` : ""}
+      <b class="${v}">${esc(p.nombre)}</b><span class="${v}">${esc(p.apellidos.join(" "))}</span>${an ? `<small>${esc(an)}</small>` : ""}
+      ${A.anc[p.id] && g && !(p.padres || []).length ? '<small class="faltan">Faltan sus padres</small>' : ""}</button>`;
+  };
+  const sello = (p, g) => { const a = A.boda(p); return `<span class="sello"><i></i><i></i>${a ? esc((g <= 2 ? "Casados en " : "") + a) : ""}</span>`; };
+  let html = "";
+  for (let g = maxProf; g >= 0; g--) {
+    let bloques = "";
+    if (g === 0) {
+      bloques = `<div class="pareja sola">${[A.yo, ...A.hermanos(A.yo)].map(p => caja(p, null, 0)).join("")}</div>`;
+    } else {
+      Object.keys(A.anc).filter(id => A.anc[id].prof === g - 1 && (P[id].padres || []).some(x => P[x]))
+        .sort((a, b) => A.anc[a].camino.join("").localeCompare(A.anc[b].camino.join("")))
+        .forEach(id => {
+          const hijo = P[id], c = A.anc[id].camino;
+          const medias = [0, 1].map(k => {
+            const q = P[hijo.padres[k]], cam = c.concat(k), rama = cam[0] * 2 + (cam[1] || 0);
+            return q ? caja(q, rama, g, hijo) : `<span class="mitad hueco" style="--c:${A.color(rama)}">?</span>`;
+          });
+          const q = P[hijo.padres[0]] || P[hijo.padres[1]];
+          bloques += `<div class="pareja">${medias.join("")}${sello(q, g)}</div><p class="de">Padres de ${A.enlace(id)}</p>`;
+        });
+    }
+    colaterales.filter(u => u.g === g).forEach(u => {
+      bloques += `<div class="pareja${u.pareja ? "" : " sola"}">${caja(u.p, u.rama, g, u.p)}${u.pareja ? caja(u.pareja, u.rama, g) + sello(u.p, 9) : ""}</div>
+        <p class="de">${esc(A.parentesco(u.p))}</p>
+        ${u.hijos.length ? `<div class="hijos" style="--c:${A.color(u.rama)}" data-rama="${u.rama}">${u.hijos.map(h => caja(h, u.rama, g - 1, h)).join("")}</div>` : ""}`;
+    });
+    if (bloques) html += `<div class="generacion">${g ? `<h3>${nombreGen(g)}</h3>` : ""}${bloques}</div>`;
+  }
+  marco.innerHTML = `<div class="lista">${html}</div>`;
+}
+
 /* ---------- Árbol clásico ---------- */
 function clasico(){
   const movil = innerWidth <= 820;
@@ -34,12 +85,7 @@ function clasico(){
     [p.nombre, ...p.apellidos].join(" ").split(" ").forEach(w => media = Math.max(media, Math.ceil(ancho(w, 17, 700)) + 24));
   });
 
-  const colaterales = window.PERSONAS.filter(p => !A.anc[p.id] && p !== A.yo && !A.hermanos(A.yo).includes(p) && (p.padres || []).some(x => A.anc[x]))
-    .map(p => {
-      const madre = p.padres.find(x => A.anc[x]), a = A.anc[madre];
-      return {p, g: a.prof - 1, lado: a.camino[0], rama: a.prof === 2 ? a.camino[0] * 2 : (a.camino.length > 1 ? a.camino[0] * 2 + a.camino[1] : a.camino[0] * 2),
-        pareja: A.parejas(p).filter(q => !A.anc[q.id])[0], hijos: A.hijos(p.id)};
-    }).sort((a, b) => a.g - b.g);
+  const colaterales = losColaterales();
   colaterales.forEach(u => [u.p, u.pareja, ...u.hijos].filter(Boolean).forEach(p =>
     [p.nombre, ...p.apellidos].join(" ").split(" ").forEach(w => media = Math.max(media, Math.ceil(ancho(w, 17, 700)) + 24))));
   const BLOQUE = media * 2;
@@ -279,12 +325,13 @@ function aplicarRama(){
 const centrar = suave => {
   const yo = $("#nodo-yo");
   if (!yo) return;
+  if (marco.scrollWidth <= marco.clientWidth + 2) return;
   const r = yo.getBoundingClientRect(), m = marco.getBoundingClientRect();
   marco.scrollTo({left: marco.scrollLeft + r.left + r.width / 2 - m.left - marco.clientWidth / 2, behavior: suave ? "smooth" : "auto"});
 };
 
 function dibujar(animar){
-  vista === "clasico" ? clasico() : abanico();
+  vista !== "clasico" ? abanico() : innerWidth <= 820 ? lista() : clasico();
   marco.classList.toggle("dibuja", !!animar);
   aplicarRama();
   centrar();

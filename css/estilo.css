@@ -223,4 +223,33 @@ body.ojo #buscar:placeholder-shown{filter:none}
 @media (max-height:500px) and (min-width:821px){
   .barra nav{flex-wrap:nowrap;overflow-x:auto}
 }
+/* Árbol del móvil */
+.lista{max-width:520px;margin:0 auto;padding:0 12px}
+.generacion{display:flex;flex-direction:column;align-items:center;margin-bottom:26px}
+.generacion h3{font:700 14px/1 "Figtree",system-ui,sans-serif;letter-spacing:0;background:var(--fondo);border-radius:999px;padding:8px 15px;margin:0 0 14px}
+.pareja{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:2px;width:100%;margin-bottom:16px}
+.pareja.sola{grid-template-columns:1fr;max-width:240px}
+.mitad{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:2px;min-width:0;padding:12px 8px 20px;border:0;border-radius:0;background:var(--c);color:var(--sobre-rama);text-align:center;line-height:1.25;overflow-wrap:anywhere;font-size:15px}
+.pareja .mitad:first-child{border-radius:18px 0 0 18px}
+.pareja .mitad:nth-child(2){border-radius:0 18px 18px 0}
+.pareja.sola .mitad{border-radius:18px;padding-bottom:12px;color:var(--sobre-tinta)}
+.pareja.sola .mitad[data-rama]:not([data-rama=""]):not(.dudosa){color:var(--sobre-rama)}
+.mitad b{font-size:17px}
+.mitad small{font-size:13.5px}
+.mitad .faltan{opacity:.85;text-decoration:underline dotted}
+.mitad.dudosa,.pareja.sola .mitad.dudosa{background:#fff;color:#23101b;border:2px dashed var(--c)}
+.mitad.hueco{background:var(--fondo);color:var(--tinta);border:2px dashed var(--c);font-size:24px;font-weight:700;justify-content:center}
+.iniciales{display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;border:2px solid currentColor;font-weight:700;margin-bottom:4px}
+.pareja .sello{position:absolute;left:50%;bottom:-11px;transform:translateX(-50%);display:flex;align-items:center;gap:0;background:#fff;color:#23101b;border:1px solid rgb(35 16 27/.18);border-radius:999px;padding:4px 10px;font-size:13px;font-weight:700;white-space:nowrap;pointer-events:none}
+.sello i{width:13px;height:13px;border:1.8px solid #23101b;border-radius:50%}
+.sello i+i{margin-left:-5px;margin-right:6px}
+.de{margin:0 0 18px;font-size:14px;color:var(--suave);text-align:center}
+.hijos{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;margin:-6px 0 22px;border-top:4px solid var(--c);padding-top:10px}
+.hijos .mitad{border-radius:16px;padding-bottom:12px}
+.lista .apagado{opacity:.18}
+@media (max-width:820px){
+  #marco{overflow-x:hidden;padding:16px 0 12px}
+  #marco svg{max-width:100%;height:auto}
+}
+
 @keyframes sube{from{transform:translateY(40px);opacity:0}}
