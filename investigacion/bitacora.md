@@ -129,3 +129,4 @@ La familia confirma los parentescos de los primos.
 
 - 31/12/2026. José Antonio aporta el certificado literal de defunción de su padre (Registro Civil de Sevilla). Confirma nacimiento, muerte, segundo apellido y nombres de los padres; no trae los apellidos de estos ni su lugar de nacimiento. La copia queda solo en documentos/solo-en-casa/ porque lleva DNI y domicilio.
 - Los tres artículos del cine llevan ahora en la web una cita corta con autor y enlace. Las copias completas siguen solo en casa, por ser de sus autores.
+- La Gaceta de 1903 (Abdón, causa por hurto en Huelva) se publica por decisión de José Antonio. Comprobado el 31/12/2026: el repositorio y la web son públicos.
