@@ -32,3 +32,6 @@
 - Dólar 1904: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS7X-N38X-Q
 - Dólar 1898: https://www.familysearch.org/ark:/61903/3:1:3QHV-V3XD-N326
 - El Pelícano: https://idus.us.es/handle/11441/102229
+
+- El corcho en Arroyo del Puerco (F. J. García Carrero, cronista oficial): https://arroyodelaluzpaisajesyfiestas.blogspot.com/2021/09/52-el-cronista-muerte-gloria-y-olvido.html
+- Quintas 1922 de otro Juan Heras Molina, de Baza: https://www.familysearch.org/ark:/61903/3:1:33S7-9YPF-Q85V

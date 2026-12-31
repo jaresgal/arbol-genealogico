@@ -8,10 +8,10 @@ window.DOCUMENTOS = [ {
 } ]; */
 window.DOCUMENTOS = [
   { id:"padron-1900", archivo:"documentos/padron-1900.jpg", resaltado:{x:9, y:41.8, ancho:79, alto:4.6}, anio:1900, titulo:"Eleuterio, taponero, en el padrón de Sevilla", ramas:[2], personas:["eleuterio","ana-centeno"],
-    que:"Hoja del padrón de 1900. {eleuterio|Eleuterio}, de 25 años y nacido en Arroyo del Puerco, como se llamaba entonces Arroyo de la Luz, vive en la parroquia de San Román con su mujer, {ana-centeno|Ana}. Oficio: taponero.",
+    que:"Hoja del padrón de 1900. {eleuterio|Eleuterio}, de 25 años y nacido en Arroyo del Puerco, como se llamaba entonces Arroyo de la Luz, vive en la parroquia de San Román con su mujer, {ana-centeno|Ana}, también de Arroyo e hija de Juan y Teresa. Oficio: taponero. Llevaban un año y dos meses en Sevilla. Él entró en quintas en 1894, en su pueblo, y sabía leer y escribir.",
     origen:"Archivo Municipal de Sevilla, visto en FamilySearch" },
   { id:"padron-1902", archivo:"documentos/padron-1902.jpg", resaltado:{x:9.5, y:40, ancho:79, alto:4}, anio:1902, titulo:"Ceferino, hijo de Lorenzo y Juana", ramas:[2], personas:["ceferino","sabina","lorenzo","juana"],
-    que:"Hoja del padrón de 1902, también en la parroquia de San Román. Dice que los padres de {ceferino|Ceferino} se llamaban {lorenzo|Lorenzo} y {juana|Juana}, y que llevaba un año en Sevilla.",
+    que:"Hoja del padrón de 1902, también en la parroquia de San Román. Dice que los padres de {ceferino|Ceferino} se llamaban {lorenzo|Lorenzo} y {juana|Juana}, y que llevaba un año en Sevilla. {sabina|Sabina} era hija de Rufino y María. Con ellos vivían dos hijas, de 7 y 4 años: la encuadernación tapa el principio de sus nombres, que acaban en «-ria» y «-tura» (quizá Ventura).",
     origen:"Archivo Municipal de Sevilla, visto en FamilySearch" },
   { id:"gaceta-1903", archivo:"documentos/gaceta-1903-abdon.jpg", resaltado:{x:6.6, y:71, ancho:28, alto:13.9}, anio:1903, titulo:"El juzgado de Huelva busca a Abdón", ramas:[2], personas:["abdon","lorenzo","juana"],
     que:"Un juez de Huelva cita a {abdon|Abdón}, de 18 años, soltero y taponero, procesado en una causa por hurto, y ordena buscarlo. Dice que es hijo de {lorenzo|Lorenzo} y {juana|Juana}, natural y vecino de Arroyo del Puerco. No se ha encontrado cómo acabó la causa ni consta que lo condenaran.",

@@ -30,6 +30,9 @@ window.PLAN = [
   { persona:"lorenzo", falta:"Segundo apellido, fechas, lugar de nacimiento y sus padres.",
     donde:"La partida de nacimiento de {moises-bisabuelo|Moisés}, que puede nombrar a sus abuelos.",
     paso:"Pedir esa partida antes de buscar en Toledo." },
+  { persona:"eleuterio", falta:"El nombre de su padre: el padrón de 1900 lo deja en blanco. Si es {lorenzo|Lorenzo}, queda probado que era hermano de {moises-bisabuelo|Moisés}.",
+    donde:"Quintas de 1894 de Arroyo del Puerco, en el Ayuntamiento o en Cáceres.",
+    paso:"Pedir su expediente de quintas (solicitud ya escrita)." },
   { persona:"pedro-munoz", falta:"Segundo apellido, fechas y sus padres; lo mismo de su mujer, Manuela Jiménez.",
     donde:"Archivo Histórico Minero de la Fundación Río Tinto y registro civil de Nerva.",
     paso:"Escribir al archivo minero por su ficha de trabajador (carta ya escrita)." }

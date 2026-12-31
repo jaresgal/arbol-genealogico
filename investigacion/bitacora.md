@@ -130,3 +130,12 @@ La familia confirma los parentescos de los primos.
 - 31/12/2026. José Antonio aporta el certificado literal de defunción de su padre (Registro Civil de Sevilla). Confirma nacimiento, muerte, segundo apellido y nombres de los padres; no trae los apellidos de estos ni su lugar de nacimiento. La copia queda solo en documentos/solo-en-casa/ porque lleva DNI y domicilio.
 - Los tres artículos del cine llevan ahora en la web una cita corta con autor y enlace. Las copias completas siguen solo en casa, por ser de sus autores.
 - La Gaceta de 1903 (Abdón, causa por hurto en Huelva) se publica por decisión de José Antonio. Comprobado el 31/12/2026: el repositorio y la web son públicos.
+
+### Tercera ronda (31/12/2026)
+- Releídos los padrones. 1902: Sabina, hija de Rufino y María; dos hijas Galán Rey, 7 y 4 años, nombres cortados («-ria», «-tura»). 1900: Ana Centeno, de Arroyo, hija de Juan y Teresa; Eleuterio, quintas en 1894 por Arroyo del Puerco, un año y dos meses en Sevilla. Nadie nuevo añadido al árbol.
+- DESCARTADO: Juan Heras Molina de las quintas de Baza de 1922 es hijo de Pedro y María. No es el hermano de Encarnación.
+- Quintas de Dólar (texto completo de FamilySearch, unas 34 páginas con «Heras», de 1838 a 1934): ningún hijo de Manuel Heras y Molina ni un Manuel Heras. Hay Heras en Dólar desde al menos 1870. Es lectura automática: no prueba que no estén.
+- FamilySearch: hijos de Ceferino, Eleuterio, Abdón y Moisés; Galán Heras, Galán Rey, Galán Centeno; Lorenzo Galán en Arroyo; Virtudes Lara; Resurrección Carrera; Resurrección Virtudes; Muñoz Jiménez en Nerva: nada que encaje.
+- Virtudes: una web de apellidos lo concentra en Sevilla (67) y Toledo (38). Nada de la familia en Toledo.
+- PARES: cuatro fichas de «Moisés Galán» sin segundo apellido o con otro. No atribuibles. Pueden pedirse al CDMH de Salamanca.
+- Geneanet, búsqueda por lugar: pide cuenta. No consultado. Prensa Histórica: nada.
