@@ -119,3 +119,4 @@ La familia confirma los parentescos de los primos.
 - Nerva: nada de Pedro, Manuela ni Carmen.
 - Sin poder mirar: prensa suiza, buscar.combatientes.es (piden comprobar que eres una persona), estudio sobre la fábrica Armstrong, fichas Taylor.
 - La familia reconoce a Abdón y a Ceferino; Eleuterio «puede ser»: sigue como probable.
+- La familia cuenta que Abdón y Ceferino trabajaban en el corcho con Moisés.

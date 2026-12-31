@@ -5,7 +5,7 @@ window.HISTORIAS = [
   { columna:"pelicula", titular:"Del corcho al cine", ramas:[2], documento:"boe-1938",
     texto:"En 1938 {moises-bisabuelo|Moisés} exportaba corcho desde Sevilla. Después montó el cine Pío XII, y {jose-abuelo|José} lo llevó junto con su bar. {jose-tio|José}, su hijo, sigue hoy con el bar." },
   { columna:"suerte", titular:"Hermanos del corcho", ramas:[2], documento:"padron-1900",
-    texto:"{eleuterio|Eleuterio} y {abdon|Abdón}, nacidos en Arroyo de la Luz, hacían tapones de corcho. {eleuterio|Eleuterio} ya vivía en Sevilla en 1900. Su hermano {moises-bisabuelo|Moisés} acabó exportando corcho." },
+    texto:"{abdon|Abdón}, {ceferino|Ceferino} y {moises-bisabuelo|Moisés} trabajaron juntos en el corcho, según la familia. {abdon|Abdón} ya hacía tapones a los 18 años. {eleuterio|Eleuterio}, probablemente otro hermano, era taponero en Sevilla en 1900." },
   { columna:"casualidad", titular:"De la plaza del corcho", ramas:[2],
     texto:"La familia viene de la plaza del Pelícano. El Pelícano, hoy lugar de trabajo de artistas, fue una fábrica de corcho de los años veinte. No consta que {moises-bisabuelo|Moisés} trabajara en ella." },
   { columna:"suerte", titular:"Minero en Nerva", ramas:[3],

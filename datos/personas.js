@@ -90,8 +90,8 @@ window.PERSONAS = [
   /* Hermanos de Moisés, encontrados en documentos */
   { id:"ceferino", nombre:"Ceferino", apellidos:["Galán","Sanguino"], sexo:"h", padres:["lorenzo","juana"], pareja:"sabina", fallecido:true,
     nacimiento:{fecha:"1873", aprox:true}, oficio:"Jornalero",
-    historia:"En 1902 llevaba un año en Sevilla con su mujer y dos hijos pequeños. El padrón dice que venía de Cáceres.",
-    estado:{ nombre:["confirmado por documento",CENSO1902], nacimiento:["confirmado por documento",CENSO1902], padres:["confirmado por documento",CENSO1902+"; la familia reconoce el nombre"], pareja:["confirmado por documento",CENSO1902], oficio:["confirmado por documento",CENSO1902], historia:["confirmado por documento",CENSO1902], fallecido:["probable",EPOCA_TIOS] } },
+    historia:"En 1902 llevaba un año en Sevilla con su mujer y dos hijos pequeños. El padrón dice que venía de Cáceres. Trabajó en el corcho con sus hermanos.",
+    estado:{ nombre:["confirmado por documento",CENSO1902], nacimiento:["confirmado por documento",CENSO1902], padres:["confirmado por documento",CENSO1902+"; la familia reconoce el nombre"], pareja:["confirmado por documento",CENSO1902], oficio:["confirmado por documento",CENSO1902], historia:["confirmado por documento",CENSO1902+"; lo del corcho lo cuenta la familia"], fallecido:["probable",EPOCA_TIOS] } },
   { id:"sabina", nombre:"Sabina", apellidos:["Rey","Hurtado"], sexo:"m", pareja:"ceferino", fallecido:true, nacimiento:{fecha:"1878", aprox:true},
     estado:{ nombre:["confirmado por documento",CENSO1902], nacimiento:["confirmado por documento",CENSO1902], pareja:["confirmado por documento",CENSO1902], fallecido:["probable",EPOCA_TIOS] } },
   { id:"eleuterio", nombre:"Eleuterio", apellidos:["Galán","Sanguino"], sexo:"h", padres:["lorenzo","juana"], pareja:"ana-centeno", fallecido:true,
@@ -101,8 +101,8 @@ window.PERSONAS = [
   { id:"ana-centeno", nombre:"Ana", apellidos:["Centeno","Villalba"], sexo:"m", pareja:"eleuterio", fallecido:true, nacimiento:{fecha:"1876", aprox:true, lugar:"arroyo"},
     estado:{ nombre:["confirmado por documento",CENSO1900], nacimiento:["confirmado por documento",CENSO1900], pareja:["confirmado por documento",CENSO1900], fallecido:["probable",EPOCA_TIOS] } },
   { id:"abdon", nombre:"Abdón", apellidos:["Galán","Sanguino"], sexo:"h", padres:["lorenzo","juana"], fallecido:true,
-    nacimiento:{fecha:"1885", aprox:true, lugar:"arroyo"}, oficio:"Taponero: hacía tapones de corcho",
-    estado:{ nombre:["confirmado por documento",GACETA1903], nacimiento:["confirmado por documento",GACETA1903], padres:["confirmado por documento",GACETA1903+"; la familia reconoce el nombre"], oficio:["confirmado por documento",GACETA1903], fallecido:["probable",EPOCA_TIOS] } },
+    nacimiento:{fecha:"1885", aprox:true, lugar:"arroyo"}, oficio:"Taponero: hacía tapones de corcho", historia:"Trabajó en el corcho con sus hermanos.",
+    estado:{ nombre:["confirmado por documento",GACETA1903], nacimiento:["confirmado por documento",GACETA1903], padres:["confirmado por documento",GACETA1903+"; la familia reconoce el nombre"], oficio:["confirmado por documento",GACETA1903], historia:["confirmado por la familia",window.FUENTE_FAMILIA], fallecido:["probable",EPOCA_TIOS] } },
 
   /* Hermanos de Encarnación, según el árbol consultado */
   { id:"carmen-heras", nombre:"Carmen", apellidos:["Heras","Molina"], sexo:"m", padres:["manuel","madre-molina"],
